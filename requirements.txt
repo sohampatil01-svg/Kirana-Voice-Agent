@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+gspread
+google-auth
+rapidfuzz
+requests
+pytest

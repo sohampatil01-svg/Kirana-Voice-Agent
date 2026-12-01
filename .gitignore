@@ -1,0 +1,15 @@
+.env
+credentials.json
+*.pem
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.ogg
+*.mp3
+*.wav
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
