@@ -365,4 +365,5 @@ GitHub: [@sohampatil01-svg](https://github.com/sohampatil01-svg)
 
 Built for **Deepavali Build Week, Project AI-11**.
 
+
 > 💡 **Build note:** the best insight on this project came from talking to a real kirana owner before writing code. Their vocabulary, brands and ordering habits shaped the alias list and edge cases above.
